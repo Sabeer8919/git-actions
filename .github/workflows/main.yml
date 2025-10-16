@@ -1,0 +1,12 @@
+name: Deploy HTML Site
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  Demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy HTML
+        run: echo "Deployed index.html successfully!"
